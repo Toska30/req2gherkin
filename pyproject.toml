@@ -1,0 +1,19 @@
+[project]
+name = "req2gherkin"
+version = "0.1.0"
+description = "Turn prose requirements into Gherkin scenarios via Claude"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Blerta Toska"}]
+dependencies = [
+    "anthropic>=0.40",
+    "click>=8.0",
+]
+
+[project.scripts]
+req2gherkin = "req2gherkin:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
